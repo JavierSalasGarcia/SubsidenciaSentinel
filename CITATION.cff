@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Si usa este software, por favor cítelo como se indica a continuación."
+title: "SubsidenciaSentinel: flujo InSAR (Sentinel-1/SBAS) para hipercubos de subsidencia"
+abstract: >-
+  Flujo reproducible en Python para medir subsidencia del terreno con InSAR
+  diferencial sobre imágenes Sentinel-1 SLC: identificación y descarga de cartas
+  desde Copernicus (CDSE), procesamiento por pares interferométricos con ESA SNAP
+  y SNAPHU, inversión SBAS con corrección robusta de errores de desenrollado de
+  fase (cycle slips) y construcción de un hipercubo de desplazamiento LOS
+  espacio-temporal. Configurado para la órbita 41 del Valle de Toluca (México) y
+  adaptable a cualquier zona.
+type: software
+authors:
+  # ADAPTAR: complete nombre(s), apellido(s) y ORCID
+  - family-names: "Salas-García"
+    given-names: "Javier"
+    affiliation: "Universidad Autónoma del Estado de México (UAEMéx)"
+    email: "proyectos@javiersalasg.com"
+    orcid: "https://orcid.org/0000-0002-1297-7893"
+date-released: "2026-06-17"
+version: "1.0.0"
+license: MIT
+keywords:
+  - InSAR
+  - Sentinel-1
+  - land subsidence
+  - SBAS
+  - DInSAR
+  - phase unwrapping
+  - Valle de Toluca
+repository-code: "https://github.com/JavierSalasGarcia/SubsidenciaSentinel"
